@@ -1,0 +1,6 @@
+com/simplespringboot/controller/ProductController.class
+com/simplespringboot/service/ProductService.class
+com/simplespringboot/HelloController.class
+com/simplespringboot/model/Product.class
+com/simplespringboot/repository/ProductRepository.class
+com/simplespringboot/DemoApplication.class

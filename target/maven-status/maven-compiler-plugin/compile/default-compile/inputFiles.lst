@@ -1,0 +1,6 @@
+/app/src/main/java/com/simplespringboot/DemoApplication.java
+/app/src/main/java/com/simplespringboot/controller/ProductController.java
+/app/src/main/java/com/simplespringboot/service/ProductService.java
+/app/src/main/java/com/simplespringboot/HelloController.java
+/app/src/main/java/com/simplespringboot/model/Product.java
+/app/src/main/java/com/simplespringboot/repository/ProductRepository.java

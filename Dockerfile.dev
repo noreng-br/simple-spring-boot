@@ -1,0 +1,18 @@
+FROM maven:3.9.6-eclipse-temurin-17
+
+RUN apt-get update && apt-get install -y inotify-tools && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+COPY pom.xml .
+RUN mvn dependency:go-offline
+
+COPY src ./src
+
+EXPOSE 8080
+
+# Script to watch for changes and recompile, while running the app in the background
+COPY dev.sh /usr/local/bin/dev.sh
+RUN chmod +x /usr/local/bin/dev.sh
+
+CMD ["/usr/local/bin/dev.sh"]

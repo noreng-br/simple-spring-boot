@@ -1,0 +1,18 @@
+openapi: 3.0.3
+info:
+  title: Simple Spring Boot API
+  description: API for managing products with SQL Server backend
+  version: 1.0.0
+servers:
+  - url: http://localhost:8080
+    description: Development server
+
+paths:
+  /api/products:
+    $ref: './paths/products.yaml#/products'
+  /api/products/{id}:
+    $ref: './paths/products.yaml#/product_by_id'
+
+components:
+  schemas:
+    $ref: './components/schemas.yaml'

@@ -1,0 +1,27 @@
+simple-spring-boot
+-----------------
+
+A very simple CRUD for practicing the development of Java Spring Boot framework
+with JPA/hibernate.
+
+Requirements:
+
+  - docker
+  - docker compose
+  - python3
+
+Usage:
+------
+
+$ cp .env.test .env
+$ docker compose build && docker compose up
+
+Handle the API calls (CRUD):
+----------------------------
+
+$ python3 scripts/product_cli.py
+
+__________________________________________________________________________
+
+Disclaimer: The project was created through the use of Prompt Engineering
+with AI agents found in prompt-texts folder

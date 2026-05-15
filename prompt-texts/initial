@@ -1,0 +1,37 @@
+1. Let's create a simple java spring boot backend with a dockerized application setup, it should have a hot-reload feature so whichever changes we make in the file it recompiles the build
+
+2. Change the name of the application from example to simple-string-boot
+
+3. Lets integrate another container application for SQL server (db: database) using the a MVC structure with JPA/hibernate for handling query related routines, we can start by creating five routes for products (get single, get many, update, create and delete)
+
+4. Does the project already includes a migration routine?
+
+5. Let's include a first migration to create the product entity
+(FlyWay)
+
+6. Let us define some python scripts (scripts folder) so we can test the routes created through a CLI interface
+
+7. Document the scripts folder
+
+8. Show the command to check the database recordings
+
+Ans:
+
+  ```
+  To enter the interactive Shell :
+
+  docker compose exec db /opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P YourStrong@Passw0rd -C -d master
+  ```
+
+  1> SELECT name, price FROM products;
+  2> GO
+
+9. Let's modify the docker compose variables so they read data from a .env file, let us also create a .env.test file so have test values
+
+10. Let us create a container to run swagger (OpenAPI) to track the resources that our application have, we can have them splited into multiple file to better identification
+
+Ans:
+
+  (Available in: http://localhost:8080/swagger-ui/index.html#/)
+
+11. Let us enable openapi docs only in the development mode

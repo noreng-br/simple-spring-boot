@@ -1,0 +1,83 @@
+products:
+  get:
+    tags:
+      - Product
+    summary: List all products
+    responses:
+      '200':
+        description: A list of products
+        content:
+          application/json:
+            schema:
+              type: array
+              items:
+                $ref: '../components/schemas.yaml#/Product'
+  post:
+    tags:
+      - Product
+    summary: Create a new product
+    requestBody:
+      required: true
+      content:
+        application/json:
+          schema:
+            $ref: '../components/schemas.yaml#/Product'
+    responses:
+      '201':
+        description: Product created
+        content:
+          application/json:
+            schema:
+              $ref: '../components/schemas.yaml#/Product'
+
+product_by_id:
+  get:
+    tags:
+      - Product
+    summary: Get a product by ID
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+    responses:
+      '200':
+        description: Product found
+      '404':
+        description: Product not found
+  put:
+    tags:
+      - Product
+    summary: Update a product
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+    requestBody:
+      required: true
+      content:
+        application/json:
+          schema:
+            $ref: '../components/schemas.yaml#/Product'
+    responses:
+      '200':
+        description: Product updated
+  delete:
+    tags:
+      - Product
+    summary: Delete a product
+    parameters:
+      - name: id
+        in: path
+        required: true
+        schema:
+          type: integer
+          format: int64
+    responses:
+      '204':
+        description: Product deleted
